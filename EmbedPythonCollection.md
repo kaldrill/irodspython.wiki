@@ -3,9 +3,8 @@
 This page only describes the python microservices, see EmbedPythonUsage for examples on how to call these microservice with the irule command.
 Manage collections and files in collections
 
-`def msiTestCollection(rescName1, rescName2, resStr, rei):`
-
-`resc1 = rescName1.parseForStr()`
+`def msiTestCollection(rescName1, rescName2, resStr, rei):
+    resc1 = rescName1.parseForStr()`
 `resc2 = rescName2.parseForStr()`
 
 `res = ''`
